@@ -1,0 +1,15 @@
+#pragma once
+
+#define BLUECAST_VERSION_MAJOR 0
+#define BLUECAST_VERSION_MINOR 1
+#define BLUECAST_VERSION_PATCH 0
+
+#define BLUECAST_VERSION_STR "0.1.0"
+
+#define BLUECAST_VERSION_NUM \
+    ((BLUECAST_VERSION_MAJOR << 16) | \
+     (BLUECAST_VERSION_MINOR << 8)  | \
+      BLUECAST_VERSION_PATCH)
+
+#define BLUECAST_VERSION_AT_LEAST(maj, min, pat) \
+    (BLUECAST_VERSION_NUM >= (((maj) << 16) | ((min) << 8) | (pat)))
